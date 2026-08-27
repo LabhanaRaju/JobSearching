@@ -1,0 +1,14 @@
+.post{
+    display: inline-flex;
+    background-color: rgb(10, 10, 10);;
+    padding: 0px;
+}
+.post button{
+    background: none;
+    color: white;
+    outline: none;
+    cursor: pointer;
+    border: none;
+    cursor: pointer;
+    
+}

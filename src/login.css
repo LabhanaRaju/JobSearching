@@ -1,0 +1,61 @@
+.fillingPage{
+   width: 100vw;
+    height: 100vh;
+    background: Black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.loginPage {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);   
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+    width: 380px;
+    padding: 30px;
+    gap: 20px;  
+    
+    background-color: rgb(61, 62, 62);
+    border-radius: 15px;
+    box-shadow: 0px 8px 30px rgba(0, 0, 0, 0.6);
+}
+
+
+.loginPage label {
+    display: flex;
+    flex-direction: column;  
+    width: 100%;
+    font-weight: 600;
+    gap: 8px;   
+}
+
+
+.loginPage input {
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+}
+
+
+.loginPage button.lg {
+    all: unset;
+    width: 30%;
+    padding: 10px;
+    border-radius: 6px;
+    background-color: black;
+    color: white;
+    text-align: center;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.loginPage button.lg:hover {
+    background-color: #333;
+}

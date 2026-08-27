@@ -1,0 +1,41 @@
+.achive{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 500px;
+}
+.achive-set{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+.achived-name{
+    display: flex;
+    align-items: center;
+     background: #222;
+     gap: 5px;
+     padding: 5px 10px;
+     border-radius: 20px;
+     color: white;
+     font-size: 14px;
+}
+.achive-set button{
+    color: red;
+    background: none;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+
+}
+.achive input{
+    outline: none;
+    border: none;
+    background-color:black ;
+    border-bottom: none;
+    color: white;
+    transition: border-bottom 0.2s ease-in-out;
+
+}
+.achive input:focus {
+  border-bottom: 1px solid grey;
+}

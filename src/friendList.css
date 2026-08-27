@@ -1,0 +1,20 @@
+.friends{
+    display: inline-flex;
+    background-color:  rgb(10, 10, 10);;
+    padding: 0px;
+}
+.friends button{
+    background: none;
+    color: white;
+    outline: none;
+    cursor: pointer;
+    border: none;
+    
+}
+.friends i{
+    background: none;
+    color: white;
+    margin: 0;
+    border: none;
+
+}

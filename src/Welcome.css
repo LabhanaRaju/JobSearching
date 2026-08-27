@@ -1,0 +1,64 @@
+.welcome {
+  width: 300px;
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: rgb(231, 169, 76);
+  position: fixed;
+  top: 50%;
+  transform: translate(-150%, -50%);
+  border-radius: 3%;
+  box-shadow: 2px 2px 1px 1px grey;
+  z-index: 1000;
+  transition: transform 0.5s ease-in-out;
+}
+
+.slideIn {
+    transform: translate(0%, -50%);
+  
+}
+
+.slideOut {
+    transform: translate(300%, -50%);
+  
+}
+
+.text {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 10px;
+  position: relative;
+}
+
+.image {
+  display: flex;
+  justify-content: center;
+  width: 120px;
+  height: 120px;
+  position: relative;
+}
+
+.into {
+  all: unset;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  border-radius: 3%;
+  background-color: rgb(242, 240, 237);
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  font-size: 20px;
+  font-weight: bold;
+  color: red;
+}
+
+.into:hover {
+  background-color: #542525;
+  border: 1px solid rgb(24, 22, 22);
+}

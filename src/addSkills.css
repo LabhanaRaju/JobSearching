@@ -1,0 +1,44 @@
+.skills-container {
+  display: flex;
+  flex-direction:column;
+  gap: 10px;
+  width: 500px;
+}
+
+.skills-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.skill-chip {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 10px;
+  background: #222;
+  color: white;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+.skill-chip button {
+  background: none;
+  border: none;
+  color: red;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.skill-input {
+  border: none;
+  outline: none;
+  background-color: black;
+  color: white;
+  border-bottom: none;
+  transition: border-bottom 0.2s ease-in-out;
+}
+
+.skill-input:focus {
+  border-bottom: 1px solid grey;
+}

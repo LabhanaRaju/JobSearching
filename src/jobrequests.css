@@ -1,0 +1,19 @@
+.jRequests {
+position: relative;
+position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  height: 80%;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, text-shadow 0.25s ease;
+}
+
+.jRequests:hover {
+  transform:  scale(1.15);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.35);
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.5);
+}

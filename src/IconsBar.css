@@ -1,0 +1,46 @@
+.navbar {
+  display: flex;
+  align-items: center;
+  height: 50px;
+  background-color: black;
+  padding: 0 20px;
+}
+
+.nav-left {
+  flex: 0 0 auto;
+}
+
+.nav-center {
+  flex: 1;
+  display: flex;
+  justify-content: space-evenly;
+  gap: 25px;
+}
+
+.nav-right {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+}
+
+.signup button.icon {
+  display: flex;
+  width: 40px;
+  height: 40px;
+  border: 2px solid black;
+  border-radius: 50%;
+  background-color: white;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+
+.signup button.icon i.bi-person {
+  font-size: 1.2rem;
+  line-height: 1;
+}
+.signup button.icon:hover {
+  box-shadow: 4px 0 15px rgba(0, 0, 0, 0.5);
+   background-color: white;
+}

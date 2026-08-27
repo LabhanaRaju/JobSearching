@@ -1,0 +1,20 @@
+.searchbar{
+    position: sticky;
+    padding: 5px;
+    display: flex;
+   flex-direction: row;
+
+
+}
+input.enter{
+    padding: 8px;
+    border-radius: 15px;
+    width: 400px;
+}
+.bi.bi-search{
+  position: relative;
+  opacity: 0.4;
+  color: rgb(241, 238, 235);
+  top: 15%;
+  font-size: 25px;
+}

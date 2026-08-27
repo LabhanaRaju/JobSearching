@@ -1,0 +1,65 @@
+.menu1 {
+  position: relative;
+  display: inline-block;
+  padding: 0;
+  margin: 0;
+}
+
+.menu1 button {
+  all: unset; 
+  left: 0%;
+  padding: 4px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 2px;
+  cursor: pointer;
+}
+
+button i.bi.bi-list {
+  color: azure;
+  font-size: 30px;
+  display: block;
+}
+
+.slide {
+  position: absolute;
+  top: 17%;
+  width: 20%;
+  height: 80%;
+  background-color: rgb(11, 12, 12);
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+  border: 3px solid rgb(19, 18, 18);
+  transform: translate(-130%); 
+}
+.slide.transition-enabled {
+  transition: transform 0.5s ease-in-out;
+}
+.slide.open {
+  transform: translateX(-5%);
+}
+.slide nav {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 60%;
+  align-items: center;
+}
+
+.slide nav a {
+  display: block;
+  text-decoration: none;
+  color: white;
+  padding: 8px 12px;
+  width: 80%;
+  text-align: center;
+  transition: transform 0.3s ease-out;
+}
+
+.slide nav a:hover {
+  transform: scale(1.5);
+  color: azure;
+}

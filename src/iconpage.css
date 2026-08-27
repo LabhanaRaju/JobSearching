@@ -1,0 +1,32 @@
+.ipage {
+  position: fixed;
+  display: inline-flex;
+  flex-direction: column;
+  background-color: white;
+  box-shadow: 4px 0 15px rgba(0,0, 0,0.5);
+  padding: 1rem;
+  left: 88%;
+  bottom: 63%;
+}
+
+.ipage nav {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.ipage a {
+  text-decoration: none;
+  color: black;
+  font-weight: 500;
+  display: flex;
+  align-items: center; 
+  gap: 0.5rem;         
+}
+
+.ipage a i {
+  font-size: 1.2rem; 
+  margin: 0;         
+  width: auto;       
+  padding: 0;
+}
